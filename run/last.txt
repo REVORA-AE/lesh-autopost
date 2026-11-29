@@ -1,4 +1,12 @@
-14:13:53 insights: first error: GET /17922496572529165/insights -> 400 {"error":{"message":"Unsupported get request. Object with ID '17922496572529165' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api","code":100,"type":"GraphMethodException","error_subcode":33,"fbtrace_id":"ATAsDzS-SA8xSSoE2W
-14:14:38 stats saved for 5 reels and 0 stories
-14:14:39 comments unavailable for 004-number-plates GET /17922496572529165/comments -> 400 {"error":{"message":"Unsupported get request. Object with ID '17922496572529165' does not exist, cannot be loaded due to 
-14:14:40 comments: 0 new, 0 in the inbox, 0 open questions
+15:35:54 account @leshexplained (business portfolio token)
+15:35:54 SKIP s-1123-new is more than 12 hours late; it needs a new time
+15:35:54 SKIP s-1124-guess-q is more than 12 hours late; it needs a new time
+15:35:54 SKIP s-1124-guess-a is more than 12 hours late; it needs a new time
+15:35:55 preparing 006-bus-stops for 2026-11-29T16:00:00+00:00
+15:35:57 container 18088593275380864 IN_PROGRESS In Progress: Media is still being processed.
+15:36:12 container 18088593275380864 IN_PROGRESS In Progress: Media is still being processed.
+15:36:28 container 18088593275380864 FINISHED Finished: Media has been uploaded and it is ready to be published.
+16:00:12 PUBLISHED 006-bus-stops https://www.instagram.com/reel/DgVKm48yjBk/
+16:00:12 preparing s-006-new for 2026-11-29T16:05:00+00:00
+16:00:17 container 18088599434380864 FINISHED Finished: Media has been uploaded and it is ready to be published.
+16:05:05 PUBLISHED s-006-new https://www.instagram.com/stories/leshexplained/4041195063232836608

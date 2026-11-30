@@ -1,4 +1,9 @@
-21:22:54 account @leshexplained (business portfolio token)
-21:22:54 SKIP s-1123-new is more than 12 hours late; it needs a new time
-21:22:54 SKIP s-1124-guess-q is more than 12 hours late; it needs a new time
-21:22:54 SKIP s-1124-guess-a is more than 12 hours late; it needs a new time
+08:07:06 account @leshexplained (business portfolio token)
+08:07:06 SKIP s-1123-new is more than 12 hours late; it needs a new time
+08:07:06 SKIP s-1124-guess-q is more than 12 hours late; it needs a new time
+08:07:06 SKIP s-1124-guess-a is more than 12 hours late; it needs a new time
+08:07:06 preparing s-007-teaser for 2026-11-30T08:30:00+00:00
+08:07:07 container 18088757108380864 IN_PROGRESS In Progress: Media is still being processed.
+08:07:23 container 18088757108380864 IN_PROGRESS In Progress: Media is still being processed.
+08:07:38 container 18088757108380864 FINISHED Finished: Media has been uploaded and it is ready to be published.
+08:30:08 PUBLISHED s-007-teaser https://www.instagram.com/stories/leshexplained/4041681749024705557

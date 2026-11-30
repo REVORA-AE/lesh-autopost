@@ -1,12 +1,4 @@
-15:14:11 account @leshexplained (business portfolio token)
-15:14:11 SKIP s-1123-new is more than 12 hours late; it needs a new time
-15:14:11 SKIP s-1124-guess-q is more than 12 hours late; it needs a new time
-15:14:11 SKIP s-1124-guess-a is more than 12 hours late; it needs a new time
-15:14:12 preparing 007-dewa-slabs for 2026-11-30T16:00:00+00:00
-15:14:14 container 18088836386380864 IN_PROGRESS In Progress: Media is still being processed.
-15:14:30 container 18088836386380864 IN_PROGRESS In Progress: Media is still being processed.
-15:14:46 container 18088836386380864 FINISHED Finished: Media has been uploaded and it is ready to be published.
-16:00:13 PUBLISHED 007-dewa-slabs https://www.instagram.com/reel/DgXs6WtBKlR/
-16:00:13 preparing s-007-new for 2026-11-30T16:05:00+00:00
-16:00:20 container 18088846571380864 FINISHED Finished: Media has been uploaded and it is ready to be published.
-16:05:06 PUBLISHED s-007-new https://www.instagram.com/stories/leshexplained/4041919858996043426
+16:05:30 account @leshexplained (business portfolio token)
+16:05:30 SKIP s-1123-new is more than 12 hours late; it needs a new time
+16:05:30 SKIP s-1124-guess-q is more than 12 hours late; it needs a new time
+16:05:30 SKIP s-1124-guess-a is more than 12 hours late; it needs a new time

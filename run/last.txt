@@ -1,5 +1,4 @@
-03:41:58 account @leshexplained (business portfolio token)
-03:41:58 SKIP s-1123-new is more than 12 hours late; it needs a new time
-03:41:58 SKIP s-1124-guess-q is more than 12 hours late; it needs a new time
-03:41:58 SKIP s-1124-guess-a is more than 12 hours late; it needs a new time
-03:41:59 SKIP 004t-number-plates-2d is more than 12 hours late; it needs a new time
+04:59:18 insights: first error: GET /17922496572529165/insights -> 400 {"error":{"message":"Unsupported get request. Object with ID '17922496572529165' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api","code":100,"type":"GraphMethodException","error_subcode":33,"fbtrace_id":"ADibV4sIiTjDkA_Hgw
+04:59:53 stats saved for 7 reels and 0 stories
+04:59:54 comments unavailable for 004-number-plates GET /17922496572529165/comments -> 400 {"error":{"message":"Unsupported get request. Object with ID '17922496572529165' does not exist, cannot be loaded due to 
+04:59:55 comments: 0 new, 0 in the inbox, 0 open questions

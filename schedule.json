@@ -305,6 +305,30 @@
       "file": "stories/s-011-new.jpg",
       "publish_at": "2026-12-07T20:05:00+04:00",
       "approved": true
+    },
+    {
+      "id": "s-012-teaser",
+      "kind": "story",
+      "file": "stories/s-012-teaser.mp4",
+      "publish_at": "2026-12-08T12:30:00+04:00",
+      "approved": true
+    },
+    {
+      "id": "012-metro-gold",
+      "file": "012-metro-gold.mp4",
+      "publish_at": "2026-12-08T20:00:00+04:00",
+      "thumb_offset_ms": 2900,
+      "caption": "Part of every Dubai Metro train costs double.\nIt's the Gold Class cabin. Same train, same stops, same speed, but a trip within one zone costs 6 dirhams instead of 3. Every Gold fare is double the regular fare.\nYou get wide leather seats and panoramic views, and you need a Gold card to sit there. Ride in Gold Class with a Silver card and you can be fined.\nWomen and children have their own cabins too, at the normal fare.\n\nSend this to the friend who sits in Gold Class with a Silver card.\n\nSources: RTA, Emirates 24/7, Gulf News.\nIllustrated explainer, not to scale.\n#DubaiMetro #GoldClass #Dubai #HowItWorks #LeshExplained",
+      "approved": true,
+      "cover": "012-metro-gold-cover.jpg",
+      "duration_s": 27.35
+    },
+    {
+      "id": "s-012-new",
+      "kind": "story",
+      "file": "stories/s-012-new.jpg",
+      "publish_at": "2026-12-08T20:05:00+04:00",
+      "approved": true
     }
   ]
 }

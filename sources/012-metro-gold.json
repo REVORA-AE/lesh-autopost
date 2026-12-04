@@ -1,0 +1,75 @@
+{
+  "id": "012-metro-gold",
+  "n": "012",
+  "title": "Why does part of every Dubai Metro train cost double?",
+  "colour": "sun",
+  "checked": "2026-12-04",
+  "note": "The train, cards, towers and people are generic drawings with no livery or logo.",
+  "facts": [
+    {
+      "said": "Dubai Metro trains have a Gold Class cabin, and Gold Class fares are double the regular fare.",
+      "sources": [
+        {
+          "name": "RTA, Choose the right nol card",
+          "url": "https://www.rta.ae/wps/portal/rta/ae/public-transport/choosenolcard"
+        },
+        {
+          "name": "RTA, About the Metro",
+          "url": "https://www.rta.ae/wps/portal/rta/ae/public-transport/metro/about-metro"
+        }
+      ]
+    },
+    {
+      "said": "A trip within one zone costs AED 6 in Gold Class and AED 3 in the regular cabins (two zones: 10 and 5; more than two: 15 and 7.50).",
+      "sources": [
+        {
+          "name": "Emirates 24/7, Dubai nol card guide 2026 (Oct 2026)",
+          "url": "https://www.emirates247.com/uae-guide/dubai-nol-card-guide-2026-which-card-should-you-get-how-much-does-it-cost-and-where-can-you-use-it/6390"
+        },
+        {
+          "name": "RTA, Nol fares",
+          "url": "https://rta.ae/wps/portal/rta/ae/public-transport/Nol-Fares"
+        }
+      ]
+    },
+    {
+      "said": "Gold Class cabins have wide leather seats and panoramic views, and only Gold card holders may ride in them.",
+      "sources": [
+        {
+          "name": "RTA, About the Metro",
+          "url": "https://www.rta.ae/wps/portal/rta/ae/public-transport/metro/about-metro"
+        },
+        {
+          "name": "Gulf News, Dubai nol card guide for tourists",
+          "url": "https://gulfnews.com/uae/dubai-nol-card-guide-for-tourists-how-to-save-money-and-travel-smart-1.500069063"
+        }
+      ]
+    },
+    {
+      "said": "Riding in Gold Class without a Gold card can get you a fine (reported amounts differ, so the reel gives none).",
+      "sources": [
+        {
+          "name": "Gulf News, Dubai Metro fines",
+          "url": "https://gulfnews.com/living-in-uae/transport/dubai-metro-fines-dh100-to-dh2000-penalties-for-rule-violations-1.1733321720180"
+        },
+        {
+          "name": "Emirates 24/7, Dubai Metro: do not sneak into Gold Class",
+          "url": "https://www.emirates247.com/news/emirates/dubai-metro-do-not-sneak-into-gold-class-2015-12-20-1.614487"
+        }
+      ]
+    },
+    {
+      "said": "Trains also have cabins only for women and children, at the regular fare.",
+      "sources": [
+        {
+          "name": "RTA, About the Metro",
+          "url": "https://www.rta.ae/wps/portal/rta/ae/public-transport/metro/about-metro"
+        },
+        {
+          "name": "RTA, Nol fares (the Gold surcharge applies to Gold class only)",
+          "url": "https://rta.ae/wps/portal/rta/ae/public-transport/Nol-Fares"
+        }
+      ]
+    }
+  ]
+}

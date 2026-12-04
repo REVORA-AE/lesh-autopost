@@ -233,6 +233,30 @@
       "file": "stories/s-008-new.jpg",
       "publish_at": "2026-12-04T20:05:00+04:00",
       "approved": true
+    },
+    {
+      "id": "s-009-teaser",
+      "kind": "story",
+      "file": "stories/s-009-teaser.mp4",
+      "publish_at": "2026-12-05T12:30:00+04:00",
+      "approved": true
+    },
+    {
+      "id": "009-pink-taxis",
+      "file": "009-pink-taxis.mp4",
+      "publish_at": "2026-12-05T20:00:00+04:00",
+      "thumb_offset_ms": 1900,
+      "caption": "See a Dubai taxi with a pink roof? The driver is a woman.\nIt's the Families and Ladies taxi: driven by women, and only for women and families. Dubai's biggest taxi fleet had 6,217 taxis at the end of 2025, and just 114 of them had a pink roof. That's fewer than 2 in every 100.\nYou'll find them at the airports, malls and hospitals, or you can book one in the taxi app.\n\nSend this to the friend who thought pink was just a colour.\n\nSources: Dubai Taxi Company annual and sustainability reports 2025, dubaitaxi.ae.\nIllustrated explainer, not to scale.\n#PinkTaxi #Dubai #UAE #HowItWorks #LeshExplained",
+      "approved": true,
+      "cover": "009-pink-taxis-cover.jpg",
+      "duration_s": 23.53
+    },
+    {
+      "id": "s-009-new",
+      "kind": "story",
+      "file": "stories/s-009-new.jpg",
+      "publish_at": "2026-12-05T20:05:00+04:00",
+      "approved": true
     }
   ]
 }

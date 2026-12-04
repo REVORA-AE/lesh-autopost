@@ -1,0 +1,41 @@
+{
+  "id": "009-pink-taxis",
+  "n": "009",
+  "title": "Why do some Dubai taxis have a pink roof?",
+  "colour": "gulf",
+  "checked": "2026-12-04",
+  "note": "The taxis, people, icons and phone are generic drawings. The grid of 110 taxis with 2 pink shows the real share (114 of 6,217).",
+  "facts": [
+    {
+      "said": "Pink roof taxis are the Families and Ladies taxi: driven by women and only for women and families.",
+      "sources": [
+        {
+          "name": "Dubai Taxi Company, Families and Ladies Taxi",
+          "url": "https://dubaitaxi.ae/en/our-services/ladies-and-family-taxi"
+        },
+        {
+          "name": "Dubai Taxi Company, Sustainability Report 2025: specialised mobility services",
+          "url": "https://sr2025.dubaitaxi.ae/pdf/csr/en/social_specialised-mobility-services.pdf"
+        }
+      ]
+    },
+    {
+      "said": "Dubai's biggest taxi fleet had 6,217 taxis at the end of 2025, and 114 of them were Families and Ladies taxis: fewer than 2 in every 100.",
+      "sources": [
+        {
+          "name": "Dubai Taxi Company, Integrated Annual Report 2025: operational review",
+          "url": "https://ar2025.dubaitaxi.ae/en/operational-review"
+        }
+      ]
+    },
+    {
+      "said": "They wait at the airports, malls and hospitals, or can be booked in the taxi apps.",
+      "sources": [
+        {
+          "name": "Dubai Taxi Company, Families and Ladies Taxi",
+          "url": "https://dubaitaxi.ae/en/our-services/ladies-and-family-taxi"
+        }
+      ]
+    }
+  ]
+}

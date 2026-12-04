@@ -1,4 +1,43 @@
-05:56:25 insights: first error: GET /17922496572529165/insights -> 400 {"error":{"message":"Unsupported get request. Object with ID '17922496572529165' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api","code":100,"type":"GraphMethodException","error_subcode":33,"fbtrace_id":"ApJQX9OAqfW93HLG0v
-05:57:19 stats saved for 7 reels and 0 stories
-05:57:20 comments unavailable for 004-number-plates GET /17922496572529165/comments -> 400 {"error":{"message":"Unsupported get request. Object with ID '17922496572529165' does not exist, cannot be loaded due to 
-05:57:22 comments: 0 new, 0 in the inbox, 0 open questions
+07:39:26 account @leshexplained (business portfolio token)
+07:39:26 preparing s-1123-new for 2026-11-21T16:05:00+00:00
+07:39:31 container 18089806397380864 FINISHED Finished: Media has been uploaded and it is ready to be published.
+07:39:31 DRY RUN ok: s-1123-new is ready to publish (container 18089806397380864 will expire unused)
+07:39:32 preparing 004t-number-plates-2d for 2026-12-01T16:00:00+00:00
+Traceback (most recent call last):
+  File "/home/runner/work/lesh-autopost/lesh-autopost/poster.py", line 69, in call
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/urllib/request.py", line 187, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/urllib/request.py", line 493, in open
+    response = meth(req, response)
+  File "/usr/lib/python3.14/urllib/request.py", line 602, in http_response
+    response = self.parent.error(
+        'http', request, response, code, msg, hdrs)
+  File "/usr/lib/python3.14/urllib/request.py", line 531, in error
+    return self._call_chain(*args)
+           ~~~~~~~~~~~~~~~~^^^^^^^
+  File "/usr/lib/python3.14/urllib/request.py", line 464, in _call_chain
+    result = func(*args)
+  File "/usr/lib/python3.14/urllib/request.py", line 611, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 400: Bad Request
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/runner/work/lesh-autopost/lesh-autopost/poster.py", line 359, in <module>
+    main()
+    ~~~~^^
+  File "/home/runner/work/lesh-autopost/lesh-autopost/poster.py", line 342, in main
+    do_post(dry=True)
+    ~~~~~~~^^^^^^^^^^
+  File "/home/runner/work/lesh-autopost/lesh-autopost/poster.py", line 195, in do_post
+    cid = container(uid, post)
+  File "/home/runner/work/lesh-autopost/lesh-autopost/poster.py", line 127, in container
+    return call("POST", "/%s/media" % uid, p)["id"]
+           ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/lesh-autopost/lesh-autopost/poster.py", line 73, in call
+    raise RuntimeError("%s %s -> %s %s" % (method, path, e.code, body[:600]))
+RuntimeError: POST /17841441425903061/media -> 400 {"error":{"message":"Application does not have permission for this action","code":10,"type":"OAuthException","error_subcode":2207081,"is_transient":false,"error_user_msg":"The instagram account does not meet the trial reel follower requirement to create trial reels.","error_user_title":"Trial Reel Not Enough Followers","fbtrace_id":"AE7Uww5oi-Ftr0vXKWRkE4U"}}

@@ -1,0 +1,71 @@
+{
+  "id": "008-desert-sand",
+  "n": "008",
+  "title": "Why can't Dubai build with its own desert sand?",
+  "colour": "sun",
+  "checked": "2026-12-04",
+  "note": "The towers, crane, grains, mountains, crusher, ship, truck and sandcastle are generic drawings.",
+  "facts": [
+    {
+      "said": "Desert sand is the wrong kind of sand for concrete: dune sand also carries salt and clay that can weaken it.",
+      "sources": [
+        {
+          "name": "AGBI, Gulf construction may face imminent sand shortage (Jul 2022)",
+          "url": "https://www.agbi.com/analysis/construction/2022/07/gulf-construction-may-face-imminent-sand-shortage/"
+        },
+        {
+          "name": "The National, Dunes and don'ts: the nitty gritty about sand",
+          "url": "https://thenationalnews.com/lifestyle/dunes-and-don-ts-the-nitty-gritty-about-sand-1.516940"
+        }
+      ]
+    },
+    {
+      "said": "Wind makes desert grains fine, round and smooth, so they don't lock together in concrete; builders need angular grains.",
+      "sources": [
+        {
+          "name": "Tensar, The wrong type of sand",
+          "url": "https://tensar.co.uk/resources/articles/the-wrong-type-of-sand"
+        },
+        {
+          "name": "3DVF, Saudi Arabia and UAE import millions of tons of sand despite vast deserts (Feb 2026)",
+          "url": "https://3dvf.com/en/saudi-arabia-and-uae-import-millions-of-tons-of-sand-despite-vast-deserts-annually/"
+        }
+      ]
+    },
+    {
+      "said": "Most aggregate used in the region is quarried and crushed in the Hajar mountains of Ras Al Khaimah, Fujairah and Oman; concrete in Dubai uses beach, wadi or crushed rock sand.",
+      "sources": [
+        {
+          "name": "MEED, UAE quarries rocking on",
+          "url": "https://www.meed.com/uae-quarries-rocking-on/"
+        },
+        {
+          "name": "Dubai Municipality, advisory note on concrete aggregates",
+          "url": "https://dmpmedia.dm.gov.ae/uploads/2020/11/ADVISORY-NOTES-1-2.pdf"
+        }
+      ]
+    },
+    {
+      "said": "In 2023 the UAE imported $40.6 million of sand, most of it ($34.5 million) from Saudi Arabia; much of it is silica sand.",
+      "sources": [
+        {
+          "name": "OEC, sand trade of the United Arab Emirates",
+          "url": "https://oec.world/en/profile/bilateral-product/sand/reporter/are"
+        },
+        {
+          "name": "OEC, silica and quartz sand trade of the United Arab Emirates",
+          "url": "https://oec.world/profile/bilateral-product/silica-sands-and-quartz-sands/reporter/are"
+        }
+      ]
+    },
+    {
+      "said": "Saudi Arabia is home to most of the world's biggest sand desert, the Empty Quarter, and itself imports sand when local grades don't fit.",
+      "sources": [
+        {
+          "name": "The National, Dunes and don'ts: the nitty gritty about sand",
+          "url": "https://thenationalnews.com/lifestyle/dunes-and-don-ts-the-nitty-gritty-about-sand-1.516940"
+        }
+      ]
+    }
+  ]
+}

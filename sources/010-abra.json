@@ -1,0 +1,71 @@
+{
+  "id": "010-abra",
+  "n": "010",
+  "title": "Why does a boat ride in Dubai cost 1 dirham?",
+  "colour": "sky",
+  "checked": "2026-12-04",
+  "note": "The boats, taxi, coins and person are generic drawings.",
+  "facts": [
+    {
+      "said": "A ride on a traditional abra across Dubai Creek costs AED 1 per person; the air conditioned abra costs AED 2.",
+      "sources": [
+        {
+          "name": "RTA, Marine transport",
+          "url": "https://rta.ae/wps/portal/rta/ae/public-transport/marine/about-marine"
+        },
+        {
+          "name": "Gulf News, Explore Dubai's Creek by abra (2024)",
+          "url": "https://gulfnews.com/living-in-uae/transport/explore-dubais-creek-by-abra-deira-old-souq-station-reopens-1.1708527469683"
+        }
+      ]
+    },
+    {
+      "said": "The abra, a traditional wooden boat, is Dubai's oldest mode of public transport.",
+      "sources": [
+        {
+          "name": "Gulf News, Abra overwhelming favourite of marine commuters",
+          "url": "https://gulfnews.com/uae/transport/abra-overwhelming-favourite-of-marine-commuters-1.2248215"
+        },
+        {
+          "name": "Wikipedia, Abra (boat)",
+          "url": "https://en.wikipedia.org/wiki/Abra_(boat)"
+        }
+      ]
+    },
+    {
+      "said": "An abra takes around 20 passengers at once (RTA's newest ones up to 24).",
+      "sources": [
+        {
+          "name": "Dubai Media Office, new generation of traditional wooden abras (Feb 2021)",
+          "url": "https://www.mediaoffice.ae/en/news/2021/feb/28-02/rta-starts-formal-operation-of-new-enhanced-generation-of-traditional-wooden-abras"
+        },
+        {
+          "name": "RTA, fourth generation traditional abras (Feb 2025)",
+          "url": "https://www.rta.ae/wps/portal/rta/ae/home/news-and-media/all-news/NewsDetails/unveiling-fourth-generation-traditional-abras-to-enhance-marine-transport-network"
+        }
+      ]
+    },
+    {
+      "said": "The 1 dirham fare is paid to the driver, in cash.",
+      "sources": [
+        {
+          "name": "Wikipedia, Abra (boat)",
+          "url": "https://en.wikipedia.org/wiki/Abra_(boat)"
+        },
+        {
+          "name": "Dubai Online, Dubai abras",
+          "url": "https://www.dubai-online.com/transport/abra/"
+        }
+      ]
+    },
+    {
+      "said": "Dubai's marine transport (abras, ferries, water taxis) carried 9.7 million riders in the first half of 2025.",
+      "sources": [
+        {
+          "name": "Dubai Media Office, RTA completes final development phase of Dubai Creek stations (Sep 2025)",
+          "url": "https://mediaoffice.ae/en/news/2025/september/01-09/rta-completes-final-development-phase-of-dubai-creek-stations"
+        }
+      ]
+    }
+  ]
+}

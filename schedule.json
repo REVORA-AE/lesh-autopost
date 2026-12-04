@@ -257,6 +257,30 @@
       "file": "stories/s-009-new.jpg",
       "publish_at": "2026-12-05T20:05:00+04:00",
       "approved": true
+    },
+    {
+      "id": "s-010-teaser",
+      "kind": "story",
+      "file": "stories/s-010-teaser.mp4",
+      "publish_at": "2026-12-06T12:30:00+04:00",
+      "approved": true
+    },
+    {
+      "id": "010-abra",
+      "file": "010-abra.mp4",
+      "publish_at": "2026-12-06T20:00:00+04:00",
+      "thumb_offset_ms": 2500,
+      "caption": "In Dubai, a boat ride costs 1 dirham.\nIt's the abra, the wooden boat that is Dubai's oldest public transport. Around 20 people ride across the creek at once, and you pay the driver 1 dirham in cash. Want air conditioning? The air conditioned abra costs 2.\nDubai's boats carried 9.7 million riders in the first half of 2025.\n\nSend this to the friend who takes a taxi across the creek.\n\nSources: RTA, Dubai Media Office, Gulf News.\nIllustrated explainer, not to scale.\n#Abra #Dubai #UAE #HowItWorks #LeshExplained",
+      "approved": true,
+      "cover": "010-abra-cover.jpg",
+      "duration_s": 23.99
+    },
+    {
+      "id": "s-010-new",
+      "kind": "story",
+      "file": "stories/s-010-new.jpg",
+      "publish_at": "2026-12-06T20:05:00+04:00",
+      "approved": true
     }
   ]
 }

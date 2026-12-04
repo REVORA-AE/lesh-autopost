@@ -220,5 +220,21 @@
     "trial": null,
     "topic": "s-007-new",
     "variant": null
+  },
+  "008-desert-sand": {
+    "media_id": "18133591949493988",
+    "permalink": "https://www.instagram.com/reel/Dgh33Q8xG90/",
+    "published_at": "2026-12-04T16:00:05+0000",
+    "trial": null,
+    "topic": "008-desert-sand",
+    "variant": null
+  },
+  "s-008-new": {
+    "media_id": "17978939604177284",
+    "permalink": "https://www.instagram.com/stories/leshexplained/4044818949498528348",
+    "published_at": "2026-12-04T16:05:01+0000",
+    "trial": null,
+    "topic": "s-008-new",
+    "variant": null
   }
 }

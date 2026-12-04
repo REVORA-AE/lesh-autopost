@@ -1,1 +1,10 @@
-08:06:51 account @leshexplained (business portfolio token)
+14:02:18 account @leshexplained (business portfolio token)
+14:02:19 preparing 008-desert-sand for 2026-12-04T16:00:00+00:00
+14:02:21 container 18089890826380864 IN_PROGRESS In Progress: Media is still being processed.
+14:02:36 container 18089890826380864 IN_PROGRESS In Progress: Media is still being processed.
+14:02:52 container 18089890826380864 IN_PROGRESS In Progress: Media is still being processed.
+14:03:07 container 18089890826380864 FINISHED Finished: Media has been uploaded and it is ready to be published.
+16:00:13 PUBLISHED 008-desert-sand https://www.instagram.com/reel/Dgh33Q8xG90/
+16:00:13 preparing s-008-new for 2026-12-04T16:05:00+00:00
+16:00:18 container 18089922440380864 FINISHED Finished: Media has been uploaded and it is ready to be published.
+16:05:04 PUBLISHED s-008-new https://www.instagram.com/stories/leshexplained/4044818949498528348

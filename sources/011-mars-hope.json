@@ -1,0 +1,75 @@
+{
+  "id": "011-mars-hope",
+  "n": "011",
+  "title": "How did the UAE reach Mars on its first try?",
+  "colour": "sun",
+  "checked": "2026-12-04",
+  "note": "Mars, Earth, the probe, the numbered badges and the person are generic drawings, not the real Hope probe.",
+  "facts": [
+    {
+      "said": "On 9 February 2021 the Hope probe entered Mars orbit, making the UAE the first Arab nation and the fifth in the world to reach Mars.",
+      "sources": [
+        {
+          "name": "WAM, Hope Probe successfully arrives to Mars after complex maneuver (Feb 2021)",
+          "url": "https://www.wam.ae/en/article/hszrbqo3-hope-probe-successfully-arrives-mars-after-complex"
+        },
+        {
+          "name": "Space.com, UAE's Hope probe enters orbit around Red Planet (Feb 2021)",
+          "url": "https://www.space.com/uae-hope-mars-mission-orbit-insertion-success"
+        }
+      ]
+    },
+    {
+      "said": "Before the UAE, only India had reached Mars orbit on its very first attempt (ISRO's Mars Orbiter Mission, September 2014).",
+      "sources": [
+        {
+          "name": "NASASpaceflight, Hope arrives at Mars (Feb 2021)",
+          "url": "https://www.nasaspaceflight.com/2021/02/al-amal-orbital-arrival/"
+        },
+        {
+          "name": "collectSPACE, Hope circles Mars (Feb 2021)",
+          "url": "https://www.collectspace.com/news/news-020921a-uae-hope-emirates-mars-arrival.html"
+        }
+      ]
+    },
+    {
+      "said": "The trip took about seven months and almost 500 million kilometres (reports give 480 to 494 million km).",
+      "sources": [
+        {
+          "name": "Reuters via The Daily Star, UAE's Hope Probe enters orbit in first Arab Mars mission",
+          "url": "https://www.thedailystar.net/backpage/news/uaes-hope-probe-enters-orbit-first-arab-mars-mission-2042709"
+        },
+        {
+          "name": "AFP via phys.org, Explainer: how the UAE probe reached Mars' orbit",
+          "url": "https://phys.org/news/2021-02-uae-probe-mars-orbit.html"
+        }
+      ]
+    },
+    {
+      "said": "To be caught by Mars, Hope had one chance: a 27 minute burn of its six thrusters, run by the probe on its own, slowing it from about 121,000 to 18,000 km/h.",
+      "sources": [
+        {
+          "name": "Scientific American, The UAE's Hope probe approaches Mars (Feb 2021)",
+          "url": "https://www.scientificamerican.com/article/the-united-arab-emirates-hope-probe-approaches-mars"
+        },
+        {
+          "name": "collectSPACE, Hope circles Mars (Feb 2021)",
+          "url": "https://www.collectspace.com/news/news-020921a-uae-hope-emirates-mars-arrival.html"
+        }
+      ]
+    },
+    {
+      "said": "Hope is still circling Mars, studying its atmosphere and weather; in February 2026 the UAE Space Agency extended the mission until 2028.",
+      "sources": [
+        {
+          "name": "WAM, UAE Space Agency announces extension of Emirates Mars Mission until 2028 (Feb 2026)",
+          "url": "https://www.wam.ae/en/article/bysbi4j-uae-space-agency-announces-extension-emirates-mars"
+        },
+        {
+          "name": "CBS News, Emirates' Hope spacecraft reaches Mars (Feb 2021)",
+          "url": "https://www.cbsnews.com/news/mars-uae-emirates-hope-mission-nasa-perseverance-china-tianwen"
+        }
+      ]
+    }
+  ]
+}

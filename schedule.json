@@ -281,6 +281,30 @@
       "file": "stories/s-010-new.jpg",
       "publish_at": "2026-12-06T20:05:00+04:00",
       "approved": true
+    },
+    {
+      "id": "s-011-teaser",
+      "kind": "story",
+      "file": "stories/s-011-teaser.mp4",
+      "publish_at": "2026-12-07T12:30:00+04:00",
+      "approved": true
+    },
+    {
+      "id": "011-mars-hope",
+      "file": "011-mars-hope.mp4",
+      "publish_at": "2026-12-07T20:00:00+04:00",
+      "thumb_offset_ms": 2550,
+      "caption": "The UAE reached Mars on its first try.\nIn February 2021, the Hope probe finished a seven month trip of almost 500 million kilometres. Then it had one chance to slow down: a 27 minute engine burn that the probe had to do on its own. It worked. The Emirates became the fifth country to reach Mars, and only the second after India to get there on the first attempt.\nHope is still circling Mars, mapping its weather, and the mission now runs until 2028.\n\nSend this to the friend who wants to go to space.\n\nSources: WAM, Scientific American, NASASpaceflight, collectSPACE.\nIllustrated explainer, not to scale.\n#Mars #HopeProbe #UAE #HowItWorks #LeshExplained",
+      "approved": true,
+      "cover": "011-mars-hope-cover.jpg",
+      "duration_s": 25.13
+    },
+    {
+      "id": "s-011-new",
+      "kind": "story",
+      "file": "stories/s-011-new.jpg",
+      "publish_at": "2026-12-07T20:05:00+04:00",
+      "approved": true
     }
   ]
 }

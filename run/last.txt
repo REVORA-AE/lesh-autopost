@@ -1,9 +1,1 @@
-15:36:19 account @leshexplained (business portfolio token)
-15:36:20 preparing 009-pink-taxis for 2026-12-05T16:00:00+00:00
-15:36:22 container 18090194387380864 IN_PROGRESS In Progress: Media is still being processed.
-15:36:38 container 18090194387380864 IN_PROGRESS In Progress: Media is still being processed.
-15:36:54 container 18090194387380864 FINISHED Finished: Media has been uploaded and it is ready to be published.
-16:00:13 PUBLISHED 009-pink-taxis https://www.instagram.com/reel/DgknbaGB43d/
-16:00:13 preparing s-009-new for 2026-12-05T16:05:00+00:00
-16:00:18 container 18090200084380864 FINISHED Finished: Media has been uploaded and it is ready to be published.
-16:05:04 PUBLISHED s-009-new https://www.instagram.com/stories/leshexplained/4045543728718939923
+21:21:12 account @leshexplained (business portfolio token)

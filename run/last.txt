@@ -1,4 +1,9 @@
-14:23:42 insights: first error: GET /17922496572529165/insights -> 400 {"error":{"message":"Unsupported get request. Object with ID '17922496572529165' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api","code":100,"type":"GraphMethodException","error_subcode":33,"fbtrace_id":"Al16OQnQPskNVs_7A2
-14:24:50 stats saved for 9 reels and 0 stories
-14:24:51 comments unavailable for 004-number-plates GET /17922496572529165/comments -> 400 {"error":{"message":"Unsupported get request. Object with ID '17922496572529165' does not exist, cannot be loaded due to 
-14:24:53 comments: 0 new, 0 in the inbox, 0 open questions
+16:31:07 account @leshexplained (business portfolio token)
+16:31:08 preparing 010-abra for 2026-12-06T16:00:00+00:00
+16:31:11 container 18090482162380864 IN_PROGRESS In Progress: Media is still being processed.
+16:31:26 container 18090482162380864 IN_PROGRESS In Progress: Media is still being processed.
+16:31:41 container 18090482162380864 FINISHED Finished: Media has been uploaded and it is ready to be published.
+16:32:06 PUBLISHED 010-abra https://www.instagram.com/reel/DgnSfP4hpJX/
+16:32:06 preparing s-010-new for 2026-12-06T16:05:00+00:00
+16:32:11 container 18090482309380864 FINISHED Finished: Media has been uploaded and it is ready to be published.
+16:32:15 PUBLISHED s-010-new https://www.instagram.com/stories/leshexplained/4046284547594992837

@@ -329,6 +329,30 @@
       "file": "stories/s-012-new.jpg",
       "publish_at": "2026-12-08T20:05:00+04:00",
       "approved": true
+    },
+    {
+      "id": "s-013-teaser",
+      "kind": "story",
+      "file": "stories/s-013-teaser.mp4",
+      "publish_at": "2026-12-09T12:30:00+04:00",
+      "approved": true
+    },
+    {
+      "id": "013-camelino-taxis",
+      "file": "013-camelino-taxis.mp4",
+      "publish_at": "2026-12-09T20:00:00+04:00",
+      "thumb_offset_ms": 2950,
+      "caption": "Lesh?! Is this taxi PINK?!\nA pink roof means a woman is driving, and she only takes women and families. Dubai's biggest taxi fleet has over 6,000 cars, and only 114 are pink. Rarer than rain in August.\n\nSend this to the bro who thought pink was just a colour.\n\nMeet Camelino Karakino. What should he explain next? Comment it.\nSources: Dubai Taxi Company service page and Integrated Annual Report 2025.\nIllustrated explainer, not to scale.\n#Dubai #DubaiTaxi #UAE #HowItWorks #LeshExplained",
+      "approved": true,
+      "cover": "013-camelino-taxis-cover.jpg",
+      "duration_s": 19.13
+    },
+    {
+      "id": "s-013-new",
+      "kind": "story",
+      "file": "stories/s-013-new.jpg",
+      "publish_at": "2026-12-09T20:05:00+04:00",
+      "approved": true
     }
   ]
 }

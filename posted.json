@@ -292,5 +292,21 @@
     "trial": null,
     "topic": "s-011-teaser",
     "variant": null
+  },
+  "011-mars-hope": {
+    "media_id": "18190833718371391",
+    "permalink": "https://www.instagram.com/reel/DgptSqDByjP/",
+    "published_at": "2026-12-07T16:00:04+0000",
+    "trial": null,
+    "topic": "011-mars-hope",
+    "variant": null
+  },
+  "s-011-new": {
+    "media_id": "17907718470673988",
+    "permalink": "https://www.instagram.com/stories/leshexplained/4046993272136721811",
+    "published_at": "2026-12-07T16:05:01+0000",
+    "trial": null,
+    "topic": "s-011-new",
+    "variant": null
   }
 }

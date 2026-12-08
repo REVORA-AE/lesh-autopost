@@ -316,5 +316,21 @@
     "trial": null,
     "topic": "s-012-teaser",
     "variant": null
+  },
+  "012-metro-gold": {
+    "media_id": "17873082315658131",
+    "permalink": "https://www.instagram.com/reel/DgsVzm9MuwI/",
+    "published_at": "2026-12-08T16:00:04+0000",
+    "trial": null,
+    "topic": "012-metro-gold",
+    "variant": null
+  },
+  "s-012-new": {
+    "media_id": "18139564649509105",
+    "permalink": "https://www.instagram.com/stories/leshexplained/4047718036509515744",
+    "published_at": "2026-12-08T16:05:00+0000",
+    "trial": null,
+    "topic": "s-012-new",
+    "variant": null
   }
 }

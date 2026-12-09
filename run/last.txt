@@ -1,9 +1,1 @@
-15:36:15 account @leshexplained (business portfolio token)
-15:36:15 preparing 013-camelino-taxis for 2026-12-09T16:00:00+00:00
-15:36:17 container 18091280807380864 IN_PROGRESS In Progress: Media is still being processed.
-15:36:32 container 18091280807380864 IN_PROGRESS In Progress: Media is still being processed.
-15:36:47 container 18091280807380864 FINISHED Finished: Media has been uploaded and it is ready to be published.
-16:00:11 PUBLISHED 013-camelino-taxis https://www.instagram.com/reel/Dgu6lmQMYLx/
-16:00:11 preparing s-013-new for 2026-12-09T16:05:00+00:00
-16:00:16 container 18091288286380864 FINISHED Finished: Media has been uploaded and it is ready to be published.
-16:05:03 PUBLISHED s-013-new https://www.instagram.com/stories/leshexplained/4048442813691971986
+17:50:01 account @leshexplained (business portfolio token)

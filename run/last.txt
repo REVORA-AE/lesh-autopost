@@ -1,1 +1,6 @@
-01:29:01 account @leshexplained (business portfolio token)
+08:06:24 account @leshexplained (business portfolio token)
+08:06:24 preparing s-013-teaser for 2026-12-09T08:30:00+00:00
+08:06:26 container 18091181006380864 IN_PROGRESS In Progress: Media is still being processed.
+08:06:41 container 18091181006380864 IN_PROGRESS In Progress: Media is still being processed.
+08:06:56 container 18091181006380864 FINISHED Finished: Media has been uploaded and it is ready to be published.
+08:30:08 PUBLISHED s-013-teaser https://www.instagram.com/stories/leshexplained/4048204364349284138

@@ -1,4 +1,1 @@
-22:31:57 insights: first error: GET /17922496572529165/insights -> 400 {"error":{"message":"Unsupported get request. Object with ID '17922496572529165' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api","code":100,"type":"GraphMethodException","error_subcode":33,"fbtrace_id":"Aw7_zUoFDNvQS2iFcU
-22:32:55 stats saved for 13 reels and 0 stories
-22:32:56 comments unavailable for 004-number-plates GET /17922496572529165/comments -> 400 {"error":{"message":"Unsupported get request. Object with ID '17922496572529165' does not exist, cannot be loaded due to 
-22:32:59 comments: 0 new, 1 in the inbox, 0 open questions
+23:29:24 business portfolio token never expires; nothing to refresh

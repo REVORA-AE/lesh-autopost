@@ -1,1 +1,4 @@
-12:09:31 account @leshexplained (business portfolio token)
+13:03:33 insights: first error: GET /17922496572529165/insights -> 400 {"error":{"message":"(#100) Tried accessing nonexisting field (insights)","type":"OAuthException","code":100,"fbtrace_id":"AT2pWWL2gPky1dYgYbsRcxJ"}}
+13:04:28 stats saved for 13 reels and 0 stories
+13:04:28 comments unavailable for 004-number-plates GET /17922496572529165/comments -> 400 {"error":{"message":"(#100) Tried accessing nonexisting field (comments)","type":"OAuthException","code":100,"fbtrace_id"
+13:04:31 comments: 0 new, 1 in the inbox, 0 open questions
